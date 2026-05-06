@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs Full Stack Project 1</title>
+    <meta name="description" content="A demonstration of semantic HTML, fluid typography, and accessible web design.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        <div class="header-inner">
+            <span class="logo">DecodeLabs</span>
+            <button id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <nav id="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <h1 id="hero-title">Mastering Fundamentals</h1>
+            <p>Building robust, accessible, and responsive web experiences from scratch.</p>
+            <a href="#features" class="btn">Explore Features</a>
+        </section>
+
+        <div class="layout-grid">
+            <section class="content-grid" id="features" aria-labelledby="features-title">
+                <h2 id="features-title" class="sr-only">Key Features</h2>
+                <div class="card-container">
+                    <article class="card">
+                        <h3>Semantic Structure</h3>
+                        <p>Meaningful HTML5 landmarks ensuring content is accessible to all users and technologies.</p>
+                        <a href="#" class="btn card-btn">Learn More</a>
+                    </article>
+                    <article class="card">
+                        <h3>Fluid Design</h3>
+                        <p>Responsive typography and layouts that adapt seamlessly to any device size or orientation.</p>
+                        <a href="#" class="btn card-btn">Learn More</a>
+                    </article>
+                    <article class="card">
+                        <h3>Accessibility First</h3>
+                        <p>Keyboard navigable, screen-reader friendly, and high-contrast color combinations.</p>
+                        <a href="#" class="btn card-btn">Learn More</a>
+                    </article>
+                </div>
+            </section>
+            
+            <aside class="side-panel" aria-labelledby="aside-title">
+                <h2 id="aside-title">Quick Updates</h2>
+                <ul>
+                    <li><a href="#">Version 1.0 released</a></li>
+                    <li><a href="#">New CSS features added</a></li>
+                    <li><a href="#">Accessibility score: 100%</a></li>
+                </ul>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 DecodeLabs. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
